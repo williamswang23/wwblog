@@ -1,3 +1,5 @@
+{{ define "canonical-url" }}{{ if .Pages }}{{ .Paginator.URL | absURL }}{{ else }}{{ .Permalink }}{{ end }}{{ end }}
+
 {{ define "main" }}
 <header class="page-hero">
   <div class="shell narrow">
